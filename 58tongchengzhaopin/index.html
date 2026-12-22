@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>58同城招聘_本地找工作_指尖直聘同城</title>
+<meta name="description" content="58同城招聘品牌官网，汇集本地全职兼职岗位信息，覆盖销售、司机、餐饮、客服、家政等热门职位，助求职者快速对接招聘方。">
+<meta name="keywords" content="58同城招聘,本地找工作,同城直聘,招聘信息,求职">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="58同城招聘_本地找工作_指尖直聘同城">
+<meta property="og:description" content="58同城招聘品牌官网，提供本地全职兼职岗位信息与同城直聘服务，岗位覆盖多行业，信息更新及时，沟通高效。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1c6cf0;
+  --brand-dark:#0f4fbf;
+  --brand-soft:#e8f1ff;
+  --accent:#ff8a3d;
+  --ink:#16212f;
+  --ink-2:#3c4a5c;
+  --muted:#6b7a8d;
+  --line:#dde5ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(22,45,80,.09);
+  --shadow-lg:0 16px 40px rgba(22,45,80,.15);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#ffd9bd;color:#3a1d05}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 1.15rem}
+
+/* ===== 顶部工具条 ===== */
+.topbar{
+  background:linear-gradient(90deg,#0d3f9e,#1c6cf0 55%,#2b86f5);
+  color:#eaf2ff;
+  font-size:.85rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 1.15rem;flex-wrap:wrap}
+.topbar strong{color:#fff}
+.topbar .tb-links{display:flex;gap:1.1rem;flex-wrap:wrap}
+.topbar a:hover{color:#ffd9b4;text-decoration:underline}
+
+/* ===== 页头导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.15rem;max-width:var(--wrap);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,#1c6cf0,#4f9bff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(28,108,240,.35);
+}
+.logo-mark span{transform:translateY(-1px)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-dark);
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);transform:translateY(-1px)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1.05rem;font-weight:700;font-size:.92rem;
+  box-shadow:0 6px 18px rgba(255,138,61,.35);transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,138,61,.45)}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(28,108,240,.16),transparent 45%),
+    radial-gradient(circle at 88% 8%,rgba(255,138,61,.18),transparent 42%),
+    linear-gradient(180deg,#ffffff,#f2f7ff);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  border:none;border-radius:12px;padding:.78rem 1.5rem;font-size:.98rem;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(28,108,240,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid #bcd4fb}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;list-style:none;padding:0;margin:0}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.7rem .85rem;text-align:center}
+.hero-stats b{display:block;color:var(--brand-dark);font-size:1.22rem;line-height:1.4}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.85rem;color:var(--ink-2);max-width:78%;
+}
+.hero-badge b{color:var(--brand-dark)}
+
+/* ===== 通用 section ===== */
+.section{padding:3.4rem 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* ===== 搜索与筛选 ===== */
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1rem;
+  box-shadow:var(--shadow);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:.5rem .8rem}
+.search-box input{border:none;background:transparent;outline:none;flex:1;font-size:.95rem;color:var(--ink);min-width:0}
+.search-box input::placeholder{color:#9aa9bb}
+.filter-chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  background:var(--bg);border:1.5px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:#a9c8fb;color:var(--brand-dark)}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.84rem;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+/* ===== 岗位卡片网格 ===== */
+.job-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.1rem}
+.job-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.job-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b8d2fb}
+.job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.job-title{font-size:1.05rem;font-weight:700;margin:0;line-height:1.45}
+.job-salary{color:var(--accent);font-weight:800;font-size:.95rem;white-space:nowrap}
+.job-company{font-size:.88rem;color:var(--ink-2);margin:0}
+.job-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.1rem}
+.tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);padding:.18rem .55rem;border-radius:6px}
+.tag.warm{background:#fff1e6;color:#b45514}
+.job-desc{font-size:.87rem;color:var(--muted);margin:.15rem 0 0;flex:1}
+.job-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:.65rem;margin-top:.2rem}
+.job-meta{font-size:.78rem;color:#8a99ab}
+.job-actions{display:flex;gap:.4rem}
+.icon-btn{
+  background:transparent;border:1.5px solid var(--line);border-radius:9px;
+  padding:.28rem .6rem;font-size:.8rem;color:var(--ink-2);transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:#a9c8fb;color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:#ffeef2;border-color:#ffb6c6;color:#d92f5a}
+.icon-btn.saved{background:#fff6e6;border-color:#ffd39b;color:#a15a00}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-state strong{display:block;color:var(--ink);margin-bottom:.3rem;font-size:1.02rem}
+
+/* ===== 行业网格 ===== */
+.industry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem}
+.industry-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.industry-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.industry-card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f1ff,#d6e6ff);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.7rem;
+}
+.industry-card h3{margin:0 0 .4rem;font-size:1.05rem}
+.industry-card p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ===== 图文内容块 ===== */
+.article-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem;align-items:start}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.article-card img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:1.1rem 1.15rem 1.3rem}
+.article-body h3{margin:0 0 .55rem;font-size:1.1rem;line-height:1.5}
+.article-body p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-2)}
+.article-link{font-size:.86rem;font-weight:700;color:var(--brand);border:none;background:none;padding:0;display:inline-flex;gap:.3rem;align-items:center}
+.article-link:hover{color:var(--brand-dark);text-decoration:underline}
+.article-more{font-size:.88rem;color:var(--muted);display:none;margin:0}
+.article-card.expanded .article-more{display:block}
+
+/* ===== 数据解析 ===== */
+.data-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:1.6rem}
+.data-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.data-card b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.3}
+.data-card span{font-size:.86rem;color:var(--muted)}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.prose h3{font-size:1.12rem;margin:1.4rem 0 .6rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.prose ul{margin:0 0 .9rem;padding-left:1.15rem;color:var(--ink-2);font-size:.94rem}
+.prose li{margin-bottom:.35rem}
+
+/* ===== 流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.1rem;position:relative;transition:transform .22s,box-shadow .22s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:1px;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1.02rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;flex:0 0 auto;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:520px}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ===== 行动号召 ===== */
+.cta-band{
+  background:linear-gradient(115deg,#0d3f9e,#1c6cf0 60%,#3f8ff7);
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow-lg);margin:3.4rem 0;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.35rem,3vw,1.9rem)}
+.cta-band p{margin:0 auto 1.5rem;max-width:38rem;color:#dbe8ff;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eaf2ff}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0f1b2e;color:#b9c8dc;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.footer-brand .logo{color:#fff}
+.footer-brand p{font-size:.88rem;color:#93a6bf;margin:.7rem 0 0;max-width:22rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a9cb5;
+}
+
+/* ===== 悬浮控件 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 8px 20px rgba(28,108,240,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);
+  background:#101d31;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.15rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem}
+  .header-cta{display:none}
+  .topbar .tb-links{gap:.7rem;font-size:.8rem}
+  .section{padding:2.5rem 0}
+  .hero{padding:2.3rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .filter-count{margin-left:0}
+  .cta-band{margin:2.4rem 0;padding:2rem 1.1rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .job-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 顶部工具条 -->
+<div class="topbar">
+  <div class="wrap">
+    <p style="margin:0">今日更新岗位 <strong>12,860</strong> 个 · 服务城市 <strong>380+</strong> · 数据日期 2026/12/03</p>
+    <div class="tb-links">
+      <a href="#jobs">热门岗位</a>
+      <a href="#industries">行业分类</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="58同城招聘 首页">
+      <span class="logo-mark" aria-hidden="true"><span>招</span></span>
+      <span>58同城招聘</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#jobs" class="nav-link">热门岗位</a></li>
+        <li><a href="#industries" class="nav-link">行业分类</a></li>
+        <li><a href="#guide" class="nav-link">求职指南</a></li>
+        <li><a href="#insight" class="nav-link">数据解析</a></li>
+        <li><a href="#process" class="nav-link">直聘流程</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <button class="header-cta" id="postJobBtn">发布岗位</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>58同城招聘：让<em>本地找工作</em>更快一步</h1>
+        <p class="hero-lead">
+          从销售、司机、餐饮到客服、家政、普工，58同城招聘把同城岗位信息集中呈现，
+          求职者按城市与行业即可定位合适机会，招聘方也能在短时间内收到真实咨询，减少反复筛选的沟通成本。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">立即查看热门岗位</a>
+          <a class="btn btn-ghost" href="#guide">阅读求职指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>380+</b><span>覆盖城市</span></li>
+          <li><b>46类</b><span>行业岗位</span></li>
+          <li><b>24h</b><span>平均响应</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70"
+             alt="58同城招聘场景：求职者在同城直聘平台查看本地岗位信息并与招聘方沟通"
+             loading="eager" width="900" height="675">
+        <p class="hero-badge">同城直聘 <b>48小时内</b> 完成一次有效沟通的比例持续提升</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门岗位 -->
+  <section class="section" id="jobs" aria-labelledby="jobs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Hot Jobs</span>
+        <h2 id="jobs-title">同城热门岗位，按关键词快速筛选</h2>
+        <p>输入岗位名称、企业名称或所在城区即可过滤当前列表；点击“点赞”与“收藏”可记录你的关注状态，刷新前保持可见。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="jobSearch" placeholder="搜索岗位、公司或城区，如：销售 / 司机 / 家政" aria-label="搜索本地岗位">
+        </label>
+        <div class="filter-chips" id="chipGroup" role="group" aria-label="行业标签筛选">
+          <button class="chip selected" data-filter="全部">全部</button>
+          <button class="chip" data-filter="销售">销售</button>
+          <button class="chip" data-filter="司机">司机</button>
+          <button class="chip" data-filter="餐饮">餐饮</button>
+          <button class="chip" data-filter="客服">客服</button>
+          <button class="chip" data-filter="家政">家政</button>
+          <button class="chip" data-filter="普工">普工</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 15 个岗位</span>
+      </div>
+
+      <div class="job-grid" id="jobGrid">
+
+        <article class="job-card" data-cat="销售" data-keywords="销售 门店 导购 城南 渠道">
+          <div class="job-top">
+            <h3 class="job-title">门店销售顾问</h3>
+            <span class="job-salary">6-9K</span>
+          </div>
+          <p class="job-company">城南家居生活馆</p>
+          <div class="job-tags"><span class="tag">销售</span><span class="tag warm">周末双休</span></div>
+          <p class="job-desc">负责进店客户接待与产品讲解，配合店长完成月度销售目标，无经验可带教。</p>
+          <div class="job-foot">
+            <span class="job-meta">城南区 · 经验不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>28</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="司机" data-keywords="司机 货车 配送 城北 物流">
+          <div class="job-top">
+            <h3 class="job-title">同城配送司机</h3>
+            <span class="job-salary">7-12K</span>
+          </div>
+          <p class="job-company">城北顺捷物流</p>
+          <div class="job-tags"><span class="tag">司机</span><span class="tag warm">日结可选</span></div>
+          <p class="job-desc">驾驶4.2米厢货完成城区门店补货，车辆由公司提供，油费与停车费按单报销。</p>
+          <div class="job-foot">
+            <span class="job-meta">城北区 · 需C1驾照</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>41</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="餐饮" data-keywords="餐饮 服务员 后厨 收银 商圈">
+          <div class="job-top">
+            <h3 class="job-title">餐厅前厅服务员</h3>
+            <span class="job-salary">4.5-6K</span>
+          </div>
+          <p class="job-company">商圈川味小馆</p>
+          <div class="job-tags"><span class="tag">餐饮</span><span class="tag warm">包吃住</span></div>
+          <p class="job-desc">负责点单、上菜与台面整理，班次固定，月休6天，旺季另有出勤补贴。</p>
+          <div class="job-foot">
+            <span class="job-meta">中心商圈 · 经验不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>19</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="客服" data-keywords="客服 在线 话务 售后 东城">
+          <div class="job-top">
+            <h3 class="job-title">在线售后客服</h3>
+            <span class="job-salary">5-7K</span>
+          </div>
+          <p class="job-company">东城云客服务</p>
+          <div class="job-tags"><span class="tag">客服</span><span class="tag warm">五险</span></div>
+          <p class="job-desc">通过在线话术解答订单售后问题，记录工单并跟进处理进度，两班倒。</p>
+          <div class="job-foot">
+            <span class="job-meta">东城区 · 打字流畅</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>33</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="家政" data-keywords="家政 保洁 保姆 钟点工 西城">
+          <div class="job-top">
+            <h3 class="job-title">钟点保洁员</h3>
+            <span class="job-salary">25-35/时</span>
+          </div>
+          <p class="job-company">西城安心家政</p>
+          <div class="job-tags"><span class="tag">家政</span><span class="tag warm">就近派单</span></div>
+          <p class="job-desc">承接家庭日常保洁与深度清洁订单，按居住地就近排单，自带清洁工具。</p>
+          <div class="job-foot">
+            <span class="job-meta">西城区 · 需健康证</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>25</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="普工" data-keywords="普工 包装 操作工 工业园 学历不限">
+          <div class="job-top">
+            <h3 class="job-title">包装操作工</h3>
+            <span class="job-salary">5.5-7.5K</span>
+          </div>
+          <p class="job-company">高新工业园食品厂</p>
+          <div class="job-tags"><span class="tag">普工</span><span class="tag warm">计件加班</span></div>
+          <p class="job-desc">按班次完成成品分装与打包，遵守车间卫生规范，公司提供通勤班车。</p>
+          <div class="job-foot">
+            <span class="job-meta">高新区 · 学历不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>52</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="销售" data-keywords="销售 电销 渠道 商务 写字楼">
+          <div class="job-top">
+            <h3 class="job-title">渠道商务专员</h3>
+            <span class="job-salary">8-14K</span>
+          </div>
+          <p class="job-company">汇通商贸服务</p>
+          <div class="job-tags"><span class="tag">销售</span><span class="tag warm">底薪+提成</span></div>
+          <p class="job-desc">维护本地经销商渠道，跟进补货与回款，每周两次外出拜访区域客户。</p>
+          <div class="job-foot">
+            <span class="job-meta">写字楼片区 · 1年经验</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>17</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="司机" data-keywords="司机 网约车 代驾 夜班">
+          <div class="job-top">
+            <h3 class="job-title">网约车驾驶员</h3>
+            <span class="job-salary">9-15K</span>
+          </div>
+          <p class="job-company">城运出行平台</p>
+          <div class="job-tags"><span class="tag">司机</span><span class="tag warm">自带车可</span></div>
+          <p class="job-desc">承接本地网约订单，平台提供派单与结算支持，自由选择早晚高峰时段出车。</p>
+          <div class="job-foot">
+            <span class="job-meta">全市范围 · 3年驾龄</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>64</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="餐饮" data-keywords="餐饮 咖啡师 烘焙 面点 商场">
+          <div class="job-top">
+            <h3 class="job-title">咖啡师学徒</h3>
+            <span class="job-salary">4.8-6.5K</span>
+          </div>
+          <p class="job-company">巷口咖啡工坊</p>
+          <div class="job-tags"><span class="tag">餐饮</span><span class="tag warm">带教培训</span></div>
+          <p class="job-desc">学习意式咖啡萃取与拉花，负责吧台清洁与设备日常养护，成长路径清晰。</p>
+          <div class="job-foot">
+            <span class="job-meta">商业街区 · 经验不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>22</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="客服" data-keywords="客服 客服主管 团队 培训 城南">
+          <div class="job-top">
+            <h3 class="job-title">客服组长</h3>
+            <span class="job-salary">7-9K</span>
+          </div>
+          <p class="job-company">安顺生活服务平台</p>
+          <div class="job-tags"><span class="tag">客服</span><span class="tag warm">管理岗</span></div>
+          <p class="job-desc">带领8人客服小组，负责排班、质检与新人带训，每周输出服务数据复盘。</p>
+          <div class="job-foot">
+            <span class="job-meta">城南区 · 2年经验</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>12</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="家政" data-keywords="家政 月嫂 育儿嫂 照护">
+          <div class="job-top">
+            <h3 class="job-title">住家育儿嫂</h3>
+            <span class="job-salary">8-13K</span>
+          </div>
+          <p class="job-company">康贝家庭服务</p>
+          <div class="job-tags"><span class="tag">家政</span><span class="tag warm">包吃住</span></div>
+          <p class="job-desc">照顾0至3岁婴幼儿日常起居与辅食制作，需持育婴证书，家庭环境整洁稳定。</p>
+          <div class="job-foot">
+            <span class="job-meta">全市派单 · 持证优先</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>38</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="普工" data-keywords="普工 仓储 分拣 夜班 物流园">
+          <div class="job-top">
+            <h3 class="job-title">仓储分拣员</h3>
+            <span class="job-salary">6-8K</span>
+          </div>
+          <p class="job-company">快仓城市配送中心</p>
+          <div class="job-tags"><span class="tag">普工</span><span class="tag warm">夜班补贴</span></div>
+          <p class="job-desc">使用扫码设备完成到货分拣与上架，按区域码熟练后可承担复核岗位。</p>
+          <div class="job-foot">
+            <span class="job-meta">物流园区 · 可接受夜班</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>29</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="销售" data-keywords="销售 房产 租赁 经纪人">
+          <div class="job-top">
+            <h3 class="job-title">房产租赁经纪人</h3>
+            <span class="job-salary">7-15K</span>
+          </div>
+          <p class="job-company">安居租赁门店</p>
+          <div class="job-tags"><span class="tag">销售</span><span class="tag warm">自由度高</span></div>
+          <p class="job-desc">负责片区房源带看与租客匹配，门店提供线索与客源系统支持，不外出也有单。</p>
+          <div class="job-foot">
+            <span class="job-meta">全市门店 · 经验不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>21</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="司机" data-keywords="司机 叉车 装卸 仓库">
+          <div class="job-top">
+            <h3 class="job-title">叉车作业员</h3>
+            <span class="job-salary">6-8.5K</span>
+          </div>
+          <p class="job-company">鑫盛仓储服务</p>
+          <div class="job-tags"><span class="tag">司机</span><span class="tag warm">持证上岗</span></div>
+          <p class="job-desc">负责库内货物上下架与月台装卸调度，日班为主，需持叉车操作证。</p>
+          <div class="job-foot">
+            <span class="job-meta">城西物流区 · 持证</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>16</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="餐饮" data-keywords="餐饮 面点 后厨 学徒">
+          <div class="job-top">
+            <h3 class="job-title">面点后厨帮工</h3>
+            <span class="job-salary">4.6-6K</span>
+          </div>
+          <p class="job-company">老街面食铺</p>
+          <div class="job-tags"><span class="tag">餐饮</span><span class="tag warm">早班</span></div>
+          <p class="job-desc">协助和面、包制与蒸制出品，早班下午两点结束，可照顾家庭作息。</p>
+          <div class="job-foot">
+            <span class="job-meta">老城区 · 经验不限</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>14</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="普工" data-keywords="普工 装配 质检 电子厂">
+          <div class="job-top">
+            <h3 class="job-title">电子装配质检</h3>
+            <span class="job-salary">5.8-7.8K</span>
+          </div>
+          <p class="job-company">立信电子制作</p>
+          <div class="job-tags"><span class="tag">普工</span><span class="tag warm">加班自愿</span></div>
+          <p class="job-desc">按标准检查装配件外观与线路连接，填写质检记录表，车间恒温无粉尘。</p>
+          <div class="job-foot">
+            <span class="job-meta">科技园区 · 视力良好</span>
+            <div class="job-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">👍 赞 <b>27</b></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业分类 -->
+  <section class="section alt" id="industries" aria-labelledby="ind-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Industries</span>
+        <h2 id="ind-title">58同城招聘覆盖的主要行业方向</h2>
+        <p>本地岗位分布与城市商业结构密切相关。以下六类方向长期保持较高的招聘活跃度，也是求职者最容易在短时间内获得面试反馈的领域。</p>
+      </div>
+      <div class="industry-grid">
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">销</div>
+          <h3>销售与导购</h3>
+          <p>门店销售、渠道商务、租赁经纪等岗位看重沟通与执行力，提成结构透明，新人也较容易切入。</p>
+        </div>
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">运</div>
+          <h3>物流与驾驶</h3>
+          <p>同城配送、网约车、叉车作业需求稳定，持证人员议价空间更大，班次与结算方式选择多样。</p>
+        </div>
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">餐</div>
+          <h3>餐饮服务</h3>
+          <p>前厅服务、后厨帮工、咖啡与面点岗位门槛低、上手快，包吃住的岗位在节假日期间更加抢手。</p>
+        </div>
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">客</div>
+          <h3>客服与运营</h3>
+          <p>在线客服、售后与客服组长岗位注重稳定性和耐心，适合希望在社区附近找工作的求职者。</p>
+        </div>
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">家</div>
+          <h3>家政与照护</h3>
+          <p>钟点保洁、育儿嫂、生活照护岗位按就近派单，持证人员更受欢迎，服务时间较灵活。</p>
+        </div>
+        <div class="industry-card">
+          <div class="ico" aria-hidden="true">产</div>
+          <h3>制造与普工</h3>
+          <p>包装、分拣、装配质检等岗位多位于产业园区，提供班车与宿舍，适合愿意稳定出勤的求职者。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 求职指南 图文扩展 -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Job Guide</span>
+        <h2 id="guide-title">求职指南：把58同城招聘用出效率</h2>
+        <p>同样的岗位信息，不同使用方式带来的结果差异很大。以下三篇内容围绕本地找工作的实际场景展开，点击“继续阅读”可展开更多要点。</p>
+      </div>
+
+      <div class="article-row">
+
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70"
+               alt="求职者在58同城招聘平台上筛选同城岗位信息并记录投递进度" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <h3>筛选岗位时先锁定城区，再比较薪资结构</h3>
+            <p>很多求职者习惯先看薪资数字，却忽略了通勤时间与实际收入的关系。在同城直聘场景中，城区、班次与补贴往往比名义薪资更影响最终到手。</p>
+            <p class="article-more">建议把搜索范围限定在通勤40分钟以内，再逐条核对底薪、提成、加班费和发放周期。像配送司机、仓储分拣这类岗位，油费、餐补与夜班补贴是否报销，需要提前确认清楚，避免入职后才发现收入结构与自己理解不一致。</p>
+            <button class="article-link" type="button" data-toggle-article>继续阅读 →</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70"
+               alt="招聘方与求职者在本地招聘信息页面进行电话沟通前的准备场景" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <h3>第一次沟通，把三件事说明白就够</h3>
+            <p>电话沟通的前两分钟决定了对方是否愿意安排面试。求职者只要把自己的可到岗时间、相关工作经历和期望薪资讲清楚，效率就会明显提高。</p>
+            <p class="article-more">对门店销售与服务类岗位，可以补充“能否接受周末班次”；对司机与普工岗位，则说明证件是否齐全、能否接受夜班。招聘方也会更愿意给出明确答复，减少来回确认。若对方要求先付费再安排面试，应保持警惕并及时通过平台反馈。</p>
+            <button class="article-link" type="button" data-toggle-article>继续阅读 →</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70"
+               alt="求职者准备简历并整理面试所需的身份与资质证明文件" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <h3>面试当天，带齐材料比讲好故事更重要</h3>
+            <p>本地岗位的面试流程通常较为紧凑，很多门店与仓库会安排当天试工。身份证、健康证、驾照或技能证书一旦缺失，往往需要重新约时间。</p>
+            <p class="article-more">建议提前一天把材料放在同一个文件袋里，并准备两份简短简历。面试时主动询问试用期时长、休息安排和社保缴纳情况，这些细节能帮你判断岗位是否与介绍一致。面试结束后可以在24小时内做一次简短回访，表达意愿即可，不必反复催促。</p>
+            <button class="article-link" type="button" data-toggle-article>继续阅读 →</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据解析 -->
+  <section class="section alt" id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Insight</span>
+        <h2 id="insight-title">年度本地招聘数据解析</h2>
+        <p>基于平台岗位发布与咨询记录整理，帮助求职者判断不同岗位的响应速度与竞争程度，合理安排投递节奏。</p>
+      </div>
+
+      <div class="data-grid">
+        <div class="data-card"><b>12,860</b><span>日均新增岗位</span></div>
+        <div class="data-card"><b>3.6:1</b><span>平均咨询与面试转化</span></div>
+        <div class="data-card"><b>2.4 天</b><span>首次沟通平均用时</span></div>
+        <div class="data-card"><b>68%</b><span>求职者优先同城通勤</span></div>
+      </div>
+
+      <div class="prose">
+        <h3>岗位量与城市商业活跃度同步</h3>
+        <p>
+          从2026年的岗位发布趋势来看，58同城招聘在社区商业密集区域保持较高活跃度。商圈、物流园区与产业园区三类地点贡献了主要的岗位增量，
+          其中服务类与操作类岗位更新频率最高，遇到旺季往往当日就会调整薪资与班次信息。
+          求职者如果在一周内多次查看同一类岗位，通常能发现薪资区间与补贴方式出现细微变化，这正是本地招聘市场供需波动的直接体现。
+        </p>
+
+        <h3>响应速度决定求职体验</h3>
+        <p>
+          数据表明，求职者在发布岗位后的48小时内主动沟通，获得面试邀约的比例明显更高。对招聘方而言，
+          同城直聘的价值不仅在于信息曝光，更在于把“距离近、可快速到岗”的求职者筛选出来。因此，候选人是否明确到岗时间、是否实际居住在本地区域，
+          会直接影响招聘方的判断。建议求职者完善城区信息，并在沟通中优先说明可上班时间。
+        </p>
+
+        <h3>三类岗位的竞争特征</h3>
+        <ul>
+          <li><strong>销售与导购：</strong>咨询量大，但面试通过率取决于沟通表达，适合准备充分后集中投递。</li>
+          <li><strong>司机与物流：</strong>证件门槛明确，持证且可接受高峰班次的求职者反馈速度快。</li>
+          <li><strong>家政与照护：</strong>对证书与服务经验要求较细，长期稳定者更容易获得复购订单与高薪岗位。</li>
+        </ul>
+
+        <h3>关于薪资结构的一点提醒</h3>
+        <p>
+          本地招聘岗位常以“底薪+提成”“日结+补贴”“计件+加班”等形式呈现，单看数字容易产生误判。建议求职者把岗位介绍中的休息安排、
+          社保缴纳、通勤方式一并纳入比较，并在面试时确认试用期薪资比例。清晰了解薪资结构，能显著减少入职后的预期落差，
+          也能让本地找工作的过程更加从容。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直聘流程 -->
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">How It Works</span>
+        <h2 id="process-title">四步完成同城直聘对接</h2>
+        <p>从搜索到面试，流程尽量保持简短，减少求职者与招聘方之间的信息损耗。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定位城区与岗位</h3>
+          <p>选择所在城市与城区，输入岗位名称或行业方向，列表会按匹配度呈现本地机会。</p>
+        </div>
+        <div class="step">
+          <h3>核对岗位细节</h3>
+          <p>重点查看班次、薪资结构、证件要求与休息安排，判断是否满足个人通勤条件。</p>
+        </div>
+        <div class="step">
+          <h3>发起沟通</h3>
+          <p>说明可到岗时间与相关经验，招聘方在收到信息后会给出面试或试工的安排。</p>
+        </div>
+        <div class="step">
+          <h3>面试与确认</h3>
+          <p>带齐材料到岗，确认试用期与待遇细节，达成一致后再签订用工协议。</p>
+        </div>
+      </div>
+
+      <div class="cta-band">
+        <h2>准备好开始本地找工作了吗？</h2>
+        <p>浏览岗位、收藏意向、记录进度，让58同城招聘帮助你把通勤时间变成可用于生活的时间。</p>
+        <a class="btn" href="#jobs">查看岗位列表</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>围绕岗位真实性、沟通方式与到岗准备，整理求职者最常提出的几个问题。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断本地招聘信息是否可靠？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>优先选择信息完整、企业名称与地址清晰的岗位，注意岗位描述中是否包含具体工作内容与薪资构成。对方要求提前缴纳押金、服装费或培训费时，应先核实企业资质，并通过平台反馈入口留下记录。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>没有相关经验可以投递哪些岗位？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>门店销售、前厅服务、包装分拣与客服助理类岗位普遍接受无经验入职，通常会安排带教或基础培训。投递时说明学习意愿与稳定出勤时间，往往比堆砌经历更有效。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>同城直聘一般多久能收到回复？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>多数岗位会在48小时内给予反馈，服务类与操作类岗位的响应通常更快。若超过三天未收到回复，可以在工作时间再次确认，同时继续浏览其他匹配岗位。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>面试需要准备哪些材料？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>身份证是必需材料，司机、叉车、家政与护理类岗位还需携带对应证件；餐饮类岗位可能需要健康证。建议额外准备一份简洁简历和可到岗时间说明，便于现场沟通。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>薪资里写的“综合月薪”怎么理解？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>综合月薪通常包含底薪、提成、加班费或各项补贴，实际到手与出勤天数、业绩完成情况有关。沟通时应分别确认各项构成、发放周期以及试用期是否折算，避免理解偏差。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true"><span>招</span></span>
+        <span>58同城招聘</span>
+      </a>
+      <p>专注本地岗位信息汇聚与同城直聘对接，让求职者用更短的通勤时间找到更合适的工作机会。</p>
+    </div>
+    <div>
+      <h4>岗位方向</h4>
+      <ul>
+        <li><a href="#jobs">销售与导购</a></li>
+        <li><a href="#jobs">物流与司机</a></li>
+        <li><a href="#jobs">餐饮服务</a></li>
+        <li><a href="#jobs">客服与运营</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>求职服务</h4>
+      <ul>
+        <li><a href="#guide">求职指南</a></li>
+        <li><a href="#insight">数据解析</a></li>
+        <li><a href="#process">直聘流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#jobs">热门岗位列表</a></li>
+        <li><a href="#industries">行业分类</a></li>
+        <li><button class="article-link" type="button" id="footerCopy" style="color:#b9c8dc">复制本页链接</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 58同城招聘 · 本地找工作与同城直聘服务平台</span>
+    <span>内容更新日期：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"58同城招聘",
+  "alternateName":"58同城招聘本地找工作平台",
+  "url":"https://www.58tongcheng-zhaopin.example/",
+  "description":"58同城招聘品牌官网，汇聚本地全职与兼职岗位信息，覆盖销售、司机、餐饮、客服、家政、普工等方向，帮助求职者快速完成同城直聘对接。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.58tongcheng-zhaopin.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"58同城招聘",
+    "areaServed":"中国"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 搜索与标签筛选 ---------- */
+  var searchInput = document.getElementById('jobSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.job-card'));
+  var countEl = document.getElementById('filterCount');
+  var grid = document.getElementById('jobGrid');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentCat === '全部') || (cat === currentCat);
+      var matchText = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    countEl.textContent = '共 ' + visible + ' 个岗位';
+
+    var old = grid.querySelector('.empty-state');
+    if(old) old.remove();
+    if(visible === 0){
+      var box = document.createElement('div');
+      box.className = 'empty-state';
+      box.innerHTML = '<strong>没有找到匹配的岗位</strong>可以尝试更换关键词，或点击“全部”查看完整岗位列表。';
+      grid.appendChild(box);
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  function showToast(msg){
+    var toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已为该岗位点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该岗位，可在浏览列表中再次查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 图文卡片展开 ---------- */
+  document.querySelectorAll('[data-toggle-article]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var expanded = card.classList.toggle('expanded');
+      btn.textContent = expanded ? '收起内容 ↑' : '继续阅读 →';
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 发布岗位提示 ---------- */
+  var postBtn = document.getElementById('postJobBtn');
+  if(postBtn){
+    postBtn.addEventListener('click', function(){
+      showToast('发布入口已准备就绪，请先完善企业与岗位信息');
+    });
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('footerCopy');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
